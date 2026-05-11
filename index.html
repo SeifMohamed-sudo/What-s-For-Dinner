@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="keywords" content="What's For Dinner" />
+    <title>What's For Dinner</title>
+    <link rel="icon" href="./Images/favicon (1).png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./Fonts/Roboto-VariableFont_wdth,wght.ttf" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+    <link rel="stylesheet" href="./css/index.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg my-bg-white">
+      <div class="container px-4">
+        <div class="navbar-brand d-flex align-items-center">
+          <div
+            class="nav-icon my-bg-orange-600 my-text-white rounded-circle d-flex justify-content-center align-items-center me-2"
+          >
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <div class="brand-text">
+            <h1 class="mb-0 fw-bold fs-4">What's For Dinner</h1>
+            <p class="mb-0 fs-7 my-text-gray-500">
+              Your daily meal inspiration
+            </p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02"
+          aria-controls="navbarTogglerDemo02"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <div
+            class="buttons-image ms-auto d-flex flex-column flex-lg-row gap-3"
+          >
+            <div
+              class="nav-buttons d-flex flex-column flex-lg-row align-items-start gap-3 pt-3 mt-3 pt-lg-0"
+            >
+              <button
+                class="border-0 my-text-gray-600 bg-transparent text-hover-orange-600"
+              >
+                <i class="fa-solid fa-bookmark fa-lg"></i>
+                <span class="d-lg-none">Saved Recipes</span>
+              </button>
+              <button
+                class="border-0 my-text-gray-600 bg-transparent text-hover-orange-600"
+              >
+                <i class="fa-solid fa-rotate-left fa-lg"></i>
+                <span class="d-lg-none">Recent</span>
+              </button>
+              <button
+                class="border-0 my-text-gray-600 bg-transparent text-hover-orange-600"
+              >
+                <i class="fa-solid fa-gear fa-lg"></i>
+                <span class="d-lg-none">Settings</span>
+              </button>
+            </div>
+            <div
+              class="nav-image rounded-circle bg-hover-orange-600 cursor-pointer d-flex align-items-center gap-2"
+            >
+              <img
+                src="./Images/avatar-4.jpg"
+                class="w-100 rounded-circle"
+                alt="Profile"
+              />
+              <span class="my-text-gray-600 text-hover-orange-600 d-lg-none"
+                >Profile</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <header class="min-vh-100 my-bg-yellow-50 py-5">
+      <div class="container">
+        <div class="board rounded-5 my-bg-white overflow-hidden px-0 py-0">
+          <div class="row g-4" id="rowData"></div>
+        </div>
+      </div>
+    </header>
+    <script src="./js/index.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
